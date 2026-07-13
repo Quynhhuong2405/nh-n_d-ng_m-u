@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Model Weights (Avoids GitHub 100MB limit and repo bloat)
+backend/weights/*
+!backend/weights/.gitkeep
+
+# Video samples (Echo videos are heavy and contain private data)
+backend/samples/*
+!backend/samples/.gitkeep
+
+# Local diagnostic results (optional)
+# backend/data/test_results.csv
+
+# VS Code settings
+.vscode/
